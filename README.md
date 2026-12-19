@@ -1,6 +1,6 @@
 # VN Stock Agents
 
-Mini project giúp người mới đọc dữ liệu cổ phiếu Việt Nam và theo dõi danh mục cá nhân. Giao diện Streamlit hiển thị giá, báo cáo tài chính, dòng tiền và tin tức. Agent chạy qua CrewAI và Ollama để giải thích dữ liệu và đề xuất cách ghép cột CSV/Excel.
+VN Stock Agents là ứng dụng phân tích cổ phiếu Việt Nam và theo dõi danh mục cá nhân, được thiết kế cho người mới đầu tư. Giao diện Streamlit hiển thị giá, báo cáo tài chính, dòng tiền và tin tức. Agent chạy qua CrewAI và Ollama để giải thích dữ liệu và đề xuất cách ghép cột CSV/Excel.
 
 | Luồng | Cách hoạt động |
 | --- | --- |
